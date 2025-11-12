@@ -3,11 +3,11 @@ const mongoose=require('mongoose')
 const schema_order=new mongoose.Schema({
     userId:{
         type:String,
-        require:true
+        required:true
     },
     productId:{
         type:String,
-        require:true
+        required:true
     },
     quantity:{
         type:Number,
@@ -15,7 +15,7 @@ const schema_order=new mongoose.Schema({
     },
     totalPrice:{
         type:Number,
-        require:true
+        required:true
     },
     status:{
         type:String,
@@ -41,4 +41,4 @@ const schema_order=new mongoose.Schema({
 },{timestamps:true})
 
 const Order=mongoose.model('Order',schema_order)
-module.exports={Order}
+module.exports=Order
